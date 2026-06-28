@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>数学公式示例</title>
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+<script type="text/javascript"  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"> </script>
+</head>
+<body>
+	<div id="nav">
+		Inline 行内的公式 $E=mc^2 $ ,行内的公式，行内的\(E=mc^2\)公式。
+		
+		$$c = \pm\sqrt{a^2 + b^2}$$
+		
+		$$(\sqrt{3x-1}+(1+x)^2)$$
+		
+		$$x_{1,2}=\frac{-b\pm\sqrt{\color{Red}b^2-4ac}}{2a}$$
+		
+		$${\color{Blue}x^2}+{\color{YellowOrange}2x}-{\color{OliveGreen}1}$$
+	</div>
+	 <h1>📐 数学公式展示 (TeX / LaTeX)</h1>
+    <p>本页面使用 <strong>MathJax</strong> 将 TeX 格式的数学公式渲染为 SVG。支持行内公式和独立块级公式。</p>
+
+    <div class="note">
+        <strong>💡 提示：</strong> 行内公式使用 <code>$...$</code> 或 <code>\(...\)</code>，块级公式使用 <code>$$...$$</code> 或 <code>\[...\]</code>。
+    </div>
+
+    <!-- ========== 示例1：行内公式 ========== -->
+    <h2>1. 行内公式</h2>
+    <div class="formula-box">
+        <p>勾股定理：$a^2 + b^2 = c^2$，其中 $c$ 是斜边。</p>
+        <p>自然对数的底：$e = \lim_{n \to \infty} \left(1 + \frac{1}{n}\right)^n \approx 2.71828$</p>
+        <p>使用圆括号分隔：\( \alpha + \beta = \gamma \)</p>
+    </div>
+
+    <!-- ========== 示例2：块级公式（独立显示） ========== -->
+    <h2>2. 块级公式（独立居中）</h2>
+    <div class="formula-box">
+        <p><strong>二次方程求根公式：</strong></p>
+        $$ x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} $$
+
+        <p><strong>欧拉恒等式：</strong></p>
+        \[ e^{i\pi} + 1 = 0 \]
+
+        <p><strong>正态分布概率密度函数：</strong></p>
+        $$ f(x) = \frac{1}{\sigma \sqrt{2\pi}} e^{-\frac{(x-\mu)^2}{2\sigma^2}} $$
+    </div>
+
+    <!-- ========== 示例3：矩阵与复杂公式 ========== -->
+    <h2>3. 矩阵与复杂公式</h2>
+    <div class="formula-box">
+        <p><strong>矩阵：</strong></p>
+        $$ 
+        \begin{pmatrix}
+        1 & 2 & 3 \\
+        4 & 5 & 6 \\
+        7 & 8 & 9 
+        \end{pmatrix}
+        \cdot
+        \begin{bmatrix}
+        x \\ y \\ z
+        \end{bmatrix}
+        =
+        \begin{bmatrix}
+        14 \\ 32 \\ 50
+        \end{bmatrix}
+        $$
+
+        <p><strong>积分与极限：</strong></p>
+        $$ \int_{0}^{\infty} \frac{\sin x}{x} \, dx = \frac{\pi}{2} $$
+        $$ \lim_{x \to 0} \frac{\sin x}{x} = 1 $$
+    </div>
+
+    <!-- ========== 示例4：多行对齐 ========== -->
+    <h2>4. 多行对齐公式</h2>
+    <div class="formula-box">
+        <p>使用 <code>aligned</code> 环境对齐多行公式：</p>
+        $$
+        \begin{aligned}
+        (a+b)^2 &= a^2 + 2ab + b^2 \\
+        (a-b)^2 &= a^2 - 2ab + b^2 \\
+        a^2 - b^2 &= (a+b)(a-b)
+        \end{aligned}
+        $$
+    </div>
+
+    <!-- ========== 示例5：分段函数 ========== -->
+    <h2>5. 分段函数</h2>
+    <div class="formula-box">
+        <p>使用 <code>cases</code> 环境：</p>
+        $$
+        f(x) = 
+        \begin{cases}
+        x^2, & \text{if } x \ge 0 \\
+        -x^2, & \text{if } x < 0
+        \end{cases}
+        $$
+    </div>
+</body>
+</html>
